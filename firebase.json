@@ -1,0 +1,8 @@
+{
+  "firestore": {
+    "databaseId": "ai-studio-householdenergye-040d9292-af03-4d8d-bc33-1f44d1f5237c",
+    "rules": "firestore.rules",
+    "edition": "ENTERPRISE",
+    "dataAccessMode": "FIRESTORE_NATIVE"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "User energy profile, room configuration, recommendations, and settings.",
+      "type": "object",
+      "properties": {
+        "profile": {
+          "type": "object",
+          "description": "Household details, electricity bill, and region"
+        },
+        "rooms": {
+          "type": "array",
+          "description": "List of rooms and registered appliances"
+        },
+        "security": {
+          "type": "object",
+          "description": "Encryption and privacy preferences"
+        },
+        "advice": {
+          "type": "object",
+          "description": "Tailored energy advisor recommendation plan"
+        },
+        "completedTips": {
+          "type": "object",
+          "description": "Interventions completed by the user"
+        },
+        "votedSlot": {
+          "type": "integer",
+          "description": "Voted slot for timezone alignments"
+        },
+        "userTimezone": {
+          "type": "string",
+          "description": "User current timezone preference"
+        },
+        "securityLogs": {
+          "type": "array",
+          "description": "Cryptographic shield system logs"
+        }
+      },
+      "required": ["profile", "rooms", "security"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "UserProfile",
+      "description": "Fully secure, individual user isolated document containing all tenant parameters."
+    }
+  }
+}
